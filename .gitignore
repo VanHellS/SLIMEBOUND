@@ -2,4 +2,8 @@
 *.res
 *.pdb
 *.ilk
+*.user
+x64/
+Debug/
+Release/
 .vs/
